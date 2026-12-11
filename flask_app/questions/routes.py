@@ -74,7 +74,7 @@ def sphynx(mode, custom):
             else:
                 base_url = "https://api.api-ninjas.com/v1/riddles"
 
-            header = {"X-Api-Key": current_app.config("NINJA_API_KEY")}
+            header = {"X-Api-Key": current_app.config["NINJA_API_KEY"]}
 
             response = requests.get(base_url, headers = header, timeout = 30)
                 # array of json files: {"category", "question"}
