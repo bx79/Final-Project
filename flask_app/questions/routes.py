@@ -24,7 +24,7 @@ import random
 questions = Blueprint("questions", __name__)
 
 # home page where players can start playing
-@questions.route("/home", methods = ["GET", "POST"])
+@questions.route("/", methods = ["GET", "POST"])
 def home():
     
     trivia = PickTrivia()
