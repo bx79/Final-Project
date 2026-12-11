@@ -19,7 +19,7 @@ def create_app(test_config = None):
     if test_config is not None:
         app.config.update(test_config)
 
-    app.config["NINJA_API_KEY"] = os.enviorn.get("NINJA_API_KEY")
+    app.config["NINJA_API_KEY"] = os.environ.get("NINJA_API_KEY")
 
     db.init_app(app)
     login_manager.init_app(app)
