@@ -1,0 +1,30 @@
+{% extends "header.html" %}
+{% block content %}
+
+    <h1> Login </h1>
+    <a href="{{ url_for('users.register') }}">Register here if you dont have an account</a>
+
+    <form method="POST" action="">
+        {{ form.csrf_token }}
+
+        {{ form.username.label }}
+        {{ form.username(class="form-content") }}
+        {% if form.username.errors %}
+            {% for error in form.username.errors %}
+                <span>{{ error }}</span>
+            {% endfor %}
+        {% endif %}
+
+        {{ form.password.label }}
+        {{ form.password(class="form-content") }}
+        {% if form.password.errors %}
+            {% for error in form.password.errors %}
+                <span>{{ error }}</span>
+            {% endfor %}
+        {% endif %}
+
+        {{ form.submit() }}
+
+    </form>
+
+{% endblock %}

@@ -1,0 +1,22 @@
+{% extends "header.html" %}
+{% block content %}
+
+    <div>
+        <h2> Test your brain </h2>
+    </div>
+    
+    <div>
+        <a href="{{ url_for('questions.sphynx', mode=True, custom=False) }}"> Test Your Knowledge (Trivia) </a>
+    </div>
+    <div>
+        <a href="{{ url_for('questions.sphynx', mode=False, custom=False) }}"> Test Your Wit (Riddle) </a>
+    </div>
+    <div>
+        <a href="{{ url_for('questions.sphynx', mode=True, custom=True) }}"> Test Your Knowledge (Trivia) </a>
+    </div>
+    <div>
+        <a href="{{ url_for('questions.sphynx', mode=False, custom=True) }}"> Test Your Wit (Riddle) </a>
+    </div>
+    
+
+{% endblock %}

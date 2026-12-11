@@ -1,0 +1,14 @@
+<html lang="en">
+    <head>
+        {% if title %}
+            <title>{{ title }}</title>
+        {% else %}
+            <title>Sphynx</title>
+        {% endif %}
+    </head>
+    <body>
+        {% block header %}
+            <h1>Overrideable Content</h1>
+        {% endblock %}
+    </body>
+</html>

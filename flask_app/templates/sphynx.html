@@ -1,0 +1,36 @@
+{% extends "header.html" %}
+{% block content %}
+
+    <h2>{{ question.question }}</h2>
+
+    <form method="POST">
+        {{ form.csrf_token }}
+        {{ form.answer.label }}
+        {{ form.answer(class="form-content") }}
+        {% if form.answer.errors %}
+        <div role="alert">
+            {% for error in form.answer.errors %}
+            <span>{{ error }}</span>
+            {% endfor %}
+        </div>
+        {% endif %}
+
+        {{ form.submit() }}
+    </form>
+
+    <form method="POST">
+        {{ skip.csrf_token }}
+        {{ skip.skip.label }}
+        {{ skip.skip(class="form-content") }}
+        {% if skip.skip.errors %}
+        <div role="alert">
+            {% for error in skip.skip.errors %}
+            <span>{{ error }}</span>
+            {% endfor %}
+        </div>
+        {% endif %}
+
+
+    </form>
+
+{% endblock %}
