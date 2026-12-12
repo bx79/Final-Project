@@ -910,9 +910,9 @@ html {
   width: 30rem;
   background-image: linear-gradient(to right, var(--tw-gradient-stops));
   --tw-gradient-from: #fff var(--tw-gradient-from-position);
-  --tw-gradient-to: rgb(222, 196, 167) var(--tw-gradient-to-position);
+  --tw-gradient-to: rgba(224, 193, 160, 0) var(--tw-gradient-to-position);
   --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
-  --tw-gradient-to: #fff var(--tw-gradient-to-position);
+  --tw-gradient-to: #525252 var(--tw-gradient-to-position);
   -webkit-background-clip: text;
           background-clip: text;
   text-align: center;
