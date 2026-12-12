@@ -2,7 +2,7 @@
 {% block content %}
 
     <h1>Register</h1>
-    <a class="link w-fit" href="{{ url_for('users.login') }}">Login here if you already have an account</a>
+    <a class="link-blue w-fit" href="{{ url_for('users.login') }}">Login here if you already have an account</a>
 
     <form method="POST" action="" class="card stack">
         {{ form.csrf_token }}

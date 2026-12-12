@@ -55,6 +55,10 @@
   @apply font-bold underline text-accent hover:bg-accent hover:text-base;
 }
 
+.link-blue {
+  @apply font-bold underline text-blue-800 hover:bg-blue-800 hover:text-base;
+}
+
 /* ---------- Cards ---------- */
 
 .card {
