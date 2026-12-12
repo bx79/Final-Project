@@ -836,7 +836,7 @@ html {
   display: block;
   width: -moz-fit-content;
   width: fit-content;
-  border-radius: 1000px;
+  border-radius: 0px;
   --tw-bg-opacity: 1;
   background-color: rgb(64 64 64 / var(--tw-bg-opacity));
   padding-top: 0.5rem;
