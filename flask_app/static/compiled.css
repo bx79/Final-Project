@@ -850,57 +850,14 @@ label {
   box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
 
-/* Classic (stronger) */
-
-.mode-trivia {
-  --tw-bg-opacity: 1;
-  background-color: rgb(251 146 60 / var(--tw-bg-opacity));
-}
-
-.mode-trivia:hover {
-  --tw-bg-opacity: 1;
-  background-color: rgb(253 186 116 / var(--tw-bg-opacity));
-}
-
-.mode-riddle {
-  --tw-bg-opacity: 1;
-  background-color: rgb(192 132 252 / var(--tw-bg-opacity));
-}
-
-.mode-riddle:hover {
-  --tw-bg-opacity: 1;
-  background-color: rgb(216 180 254 / var(--tw-bg-opacity));
-}
-
-/* Community (lighter) */
-
-.mode-trivia-light {
-  --tw-bg-opacity: 1;
-  background-color: rgb(254 215 170 / var(--tw-bg-opacity));
-}
-
-.mode-trivia-light:hover {
-  --tw-bg-opacity: 1;
-  background-color: rgb(255 237 213 / var(--tw-bg-opacity));
-}
-
-.mode-riddle-light {
-  --tw-bg-opacity: 1;
-  background-color: rgb(233 213 255 / var(--tw-bg-opacity));
-}
-
-.mode-riddle-light:hover {
-  --tw-bg-opacity: 1;
-  background-color: rgb(243 232 255 / var(--tw-bg-opacity));
-}
-
 .mode-desc {
   margin-top: 0.25rem;
   display: block;
   font-size: 0.875rem;
   line-height: 1.25rem;
   font-weight: 400;
-  color: rgb(43 33 24 / 0.7);
+  --tw-text-opacity: 1;
+  color: rgb(92 74 54 / var(--tw-text-opacity));
 }
 
 /* ---------- Forms ---------- */
