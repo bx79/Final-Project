@@ -13,7 +13,7 @@ import os
 def unauthorized():
     if request.path.startswith("/api/"):
         return jsonify({"error": "Authentication required"}), 401
-    return redirect(url_for("login", next=request.url))
+    return redirect(url_for('users.login', next=request.url))
 
 def custom_404(e):
     return render_template("404.html"), 404
