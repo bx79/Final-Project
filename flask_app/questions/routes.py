@@ -153,10 +153,3 @@ def write_custom():
 
     return render_template("write_question.html", form=customQuestion)
 
-@login_manager.unauthorized_handler
-def unauthorized():
-    if request.path.startswith("/api/"):
-        return jsonify({"error": "Authentication required"}), 401
-    
-    # Otherwise, redirect to login with the 'next' URL preserved
-    return redirect(url_for("login", next=request.url))

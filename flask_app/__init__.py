@@ -1,4 +1,4 @@
-from flask import Flask, render_template
+from flask import Flask, render_template, request, redirect, url_for, jsonify
 from flask_mongoengine import MongoEngine
 from flask_login import LoginManager
 from flask_bcrypt import Bcrypt
@@ -12,7 +12,13 @@ import os
 def custom_404(e):
     return render_template("404.html"), 404
 
-
+@login_manager.unauthorized_handler
+def unauthorized():
+    if request.path.startswith("/api/"):
+        return jsonify({"error": "Authentication required"}), 401
+    
+    # Otherwise, redirect to login with the 'next' URL preserved
+    return redirect(url_for("login", next=request.url))
 
 def create_app(test_config = None):
     app = Flask(__name__)
