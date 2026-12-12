@@ -9,16 +9,14 @@ from .users.routes import users
 from .questions.routes import questions
 import os
 
-def custom_404(e):
-    return render_template("404.html"), 404
-
 @login_manager.unauthorized_handler
 def unauthorized():
     if request.path.startswith("/api/"):
         return jsonify({"error": "Authentication required"}), 401
-    
-    # Otherwise, redirect to login with the 'next' URL preserved
     return redirect(url_for("login", next=request.url))
+
+def custom_404(e):
+    return render_template("404.html"), 404
 
 def create_app(test_config = None):
     app = Flask(__name__)
