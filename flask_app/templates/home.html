@@ -6,10 +6,10 @@
     <section class="stack">
         <h2>Classic questions</h2>
         <div class="grid gap-4 sm:grid-cols-2">
-            <a class="mode-card mode-trivia" href="{{ url_for('questions.sphynx', mode=True, custom=False) }}">
+            <a class="mode-card" href="{{ url_for('questions.sphynx', mode=True, custom=False) }}">
                 Trivia <span class="mode-desc">Test your knowledge</span>
             </a>
-            <a class="mode-card mode-riddle" href="{{ url_for('questions.sphynx', mode=False, custom=False) }}">
+            <a class="mode-card" href="{{ url_for('questions.sphynx', mode=False, custom=False) }}">
                 Riddle <span class="mode-desc">Test your wit</span>
             </a>
         </div>
@@ -18,10 +18,10 @@
     <section class="stack">
         <h2>Community questions</h2>
         <div class="grid gap-4 sm:grid-cols-2">
-            <a class="mode-card mode-trivia-light" href="{{ url_for('questions.sphynx', mode=True, custom=True) }}">
+            <a class="mode-card" href="{{ url_for('questions.sphynx', mode=True, custom=True) }}">
                 Trivia <span class="mode-desc">Written by other players</span>
             </a>
-            <a class="mode-card mode-riddle-light" href="{{ url_for('questions.sphynx', mode=False, custom=True) }}">
+            <a class="mode-card" href="{{ url_for('questions.sphynx', mode=False, custom=True) }}">
                 Riddle <span class="mode-desc">Written by other players</span>
             </a>
         </div>
