@@ -92,8 +92,9 @@ def sphynx(mode, custom):
     # process and evaluate user's submission
     question = session.get("question")
     submission = AnswerQuestion()
+    skip = Skip()
 
-    if submission.validate_on_submit():
+    if submission.submit.data and submission.validate_on_submit():
 
         if current_user.is_authenticated:
             User.objects(username = current_user.username).update_one(inc__quest_answered=1)
@@ -109,8 +110,8 @@ def sphynx(mode, custom):
         
         flash('wrong answer, try again')
 
-    skip = Skip()
-    if skip.validate_on_submit():
+    
+    elif skip.skip.data and skip.validate_on_submit():
         session["solved"] = 0
         return redirect(url_for('questions.results', question=question["question"], answer=question["answer"].upper(), correct=False))
 
