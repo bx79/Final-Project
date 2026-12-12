@@ -592,6 +592,11 @@ label {
   display: grid;
 }
 
+.w-fit {
+  width: -moz-fit-content;
+  width: fit-content;
+}
+
 .w-full {
   width: 100%;
 }
@@ -772,6 +777,22 @@ label {
 .link:hover {
   --tw-bg-opacity: 1;
   background-color: rgb(168 83 26 / var(--tw-bg-opacity));
+  font-size: 1rem;
+  line-height: 1.5rem;
+  --tw-text-opacity: 1;
+  color: rgb(232 217 184 / var(--tw-text-opacity));
+}
+
+.link-blue {
+  font-weight: 700;
+  --tw-text-opacity: 1;
+  color: rgb(30 64 175 / var(--tw-text-opacity));
+  text-decoration-line: underline;
+}
+
+.link-blue:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(30 64 175 / var(--tw-bg-opacity));
   font-size: 1rem;
   line-height: 1.5rem;
   --tw-text-opacity: 1;
