@@ -70,8 +70,26 @@
   @apply block bg-surface rounded-none border-2 border-black p-6 text-xl font-bold shadow-[4px_4px_0_0_#000] hover:bg-raised hover:-translate-y-1 duration-150 active:translate-x-1 active:translate-y-1 active:shadow-none;
 }
 
+/* Classic (stronger) */
+.mode-trivia {
+  @apply bg-orange-400 hover:bg-orange-300;
+}
+
+.mode-riddle {
+  @apply bg-purple-400 hover:bg-purple-300;
+}
+
+/* Community (lighter) */
+.mode-trivia-light {
+  @apply bg-orange-200 hover:bg-orange-100;
+}
+
+.mode-riddle-light {
+  @apply bg-purple-200 hover:bg-purple-100;
+}
+
 .mode-desc {
-  @apply block mt-1 text-sm font-normal text-muted;
+  @apply block mt-1 text-sm font-normal text-ink/70;
 }
 
 /* ---------- Forms ---------- */
