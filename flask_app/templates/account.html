@@ -1,7 +1,7 @@
 {% extends "header.html" %}
 {% block content %}
 
-    <h1>Welcome {{ username }}</h1>
+    <h1>Welcome {{ username }}!</h1>
 
     <div class="grid gap-4 sm:grid-cols-2">
         <div class="card">
@@ -9,8 +9,8 @@
             <p class="stat-value">{{ qs }}</p>
         </div>
         <div class="card">
-            <p class="stat-label">Answered correctly (%)</p>
-            <p class="stat-value">{{ percent }}</p>
+            <p class="stat-label">Answered correctly</p>
+            <p class="stat-value">{{ "%.2f"|format(percent) }}%</p>
         </div>
     </div>
 
