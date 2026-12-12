@@ -23,19 +23,19 @@ html {
 }
 
 .error {
-  @apply text-red-500 bg-red-900 border border-red-500 p-4 rounded-lg;
+  @apply text-red-500 bg-red-900 border border-red-500 p-4 rounded-none;
 }
 
 .form-control {
-  @apply bg-base/50 rounded-full border-2 border-hover/50 py-3 px-5 w-96 backdrop-blur-lg duration-150 focus:shadow-[0_0.5rem_3rem_-1rem_#d9893b33] focus:border-muted/50 focus:outline-none;
+  @apply bg-base/50 rounded-none border-2 border-hover/50 py-3 px-5 w-96 backdrop-blur-lg duration-150 focus:shadow-[0_0.5rem_3rem_-1rem_#d9893b33] focus:border-muted/50 focus:outline-none;
 }
 
 .form-title {
-  @apply bg-base/50 rounded-lg border-2 border-hover/50 py-3 px-4 w-full backdrop-blur-lg duration-150 focus:border-muted/50 focus:outline-none;
+  @apply bg-base/50 rounded-none border-2 border-hover/50 py-3 px-4 w-full backdrop-blur-lg duration-150 focus:border-muted/50 focus:outline-none;
 }
 
 .form-content {
-  @apply bg-base/50 rounded-lg border-2 border-hover/50 py-3 px-4 w-full backdrop-blur-lg duration-150 focus:border-muted/50 focus:outline-none;
+  @apply bg-base/50 rounded-none border-2 border-hover/50 py-3 px-4 w-full backdrop-blur-lg duration-150 focus:border-muted/50 focus:outline-none;
 }
 
 .form-button {
@@ -75,7 +75,7 @@ html {
 }
 
 .movie-img {
-  @apply rounded-xl w-full md:w-96 mb-2;
+  @apply rounded-none w-full md:w-96 mb-2;
 }
 
 .reviews {
@@ -135,5 +135,5 @@ html {
 }
 
 .decoration-main {
-  @apply absolute bottom-4 h-[100vh] w-[3000px] rounded-[100%]
+  @apply absolute bottom-4 h-[100vh] w-[3000px] rounded-[100%] bg-surface md:w-[200vw];
 }
