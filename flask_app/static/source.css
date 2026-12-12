@@ -7,7 +7,7 @@ html {
 }
 
 .navlink {
-  @apply bg-raised w-fit rounded-full py-2 px-4 hover:bg-hover duration-300 active:duration-75 active:bg-active font-bold block text-ink;
+  @apply bg-raised w-fit rounded-none border-2 border-hover py-2 px-4 hover:bg-hover duration-300 active:duration-75 active:bg-active font-bold block text-ink shadow-[4px_4px_0_0_theme(colors.base)] active:translate-x-1 active:translate-y-1 active:shadow-none;
 }
 
 .main-container {
@@ -39,11 +39,11 @@ html {
 }
 
 .form-button {
-  @apply cursor-pointer !bg-hover/50 rounded-full px-4 py-2 font-bold absolute right-1.5 top-1.5 hover:!bg-active hover:scale-105 duration-300 active:duration-75 active:scale-90 active:!bg-faint;
+  @apply cursor-pointer !bg-hover/50 rounded-none border-2 border-hover px-4 py-2 font-bold absolute right-1.5 top-1.5 hover:!bg-active duration-300 active:duration-75 active:!bg-faint active:translate-y-0.5;
 }
 
 .review-button {
-  @apply cursor-pointer !bg-hover/50 rounded-lg px-4 py-2 font-bold hover:!bg-active duration-300 active:duration-75 active:translate-y-1 active:!bg-faint;
+  @apply cursor-pointer !bg-hover/50 rounded-none border-2 border-hover px-4 py-2 font-bold shadow-[4px_4px_0_0_theme(colors.base)] hover:!bg-active duration-300 active:duration-75 active:translate-x-1 active:translate-y-1 active:shadow-none active:!bg-faint;
 }
 
 .movie-card {
