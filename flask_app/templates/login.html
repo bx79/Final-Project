@@ -1,49 +1,35 @@
 {% extends "header.html" %}
 {% block content %}
 
-    <h1> Login </h1>
-    <a href="{{ url_for('users.register') }}">Register here if you dont have an account</a>
+    <h1>Login</h1>
+    <a class="link w-fit" href="{{ url_for('users.register') }}">Register here if you don't have an account</a>
 
-    {# show flashed messages if an authentication error occurs #}
     {% with messages = get_flashed_messages() %}
-        {% if messages %}
-            {% for message in messages %}
-                <div class="error" role="alert">
-                    <span>{{ message }}</span>
-                </div>
-            {% endfor %}
-        {% endif %}
+        {% for message in messages %}
+            <div class="error" role="alert"><span>{{ message }}</span></div>
+        {% endfor %}
     {% endwith %}
 
-    <form method="POST" action="">
+    <form method="POST" action="" class="card stack">
         {{ form.csrf_token }}
 
-        <div>
-           {{ form.username.label }}
-        {{ form.username(class="form-content") }}
-        {% if form.username.errors %}
-            <div>
-                {% for error in form.username.errors %}
-                <span>{{ error }}</span>
+        <div class="field">
+            {{ form.username.label }}
+            {{ form.username(class="form-content") }}
+            {% for error in form.username.errors %}
+                <span class="field-error">{{ error }}</span>
             {% endfor %}
-            </div>
-        {% endif %} 
         </div>
 
-        <div>
+        <div class="field">
             {{ form.password.label }}
-        {{ form.password(class="form-content") }}
-        {% if form.password.errors %}
-            <div>
-                {% for error in form.password.errors %}
-                <span>{{ error }}</span>
+            {{ form.password(class="form-content") }}
+            {% for error in form.password.errors %}
+                <span class="field-error">{{ error }}</span>
             {% endfor %}
-            </div>
-        {% endif %}
         </div>
 
-        {{ form.submit() }}
-
+        {{ form.submit(class="btn") }}
     </form>
 
 {% endblock %}
