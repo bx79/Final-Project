@@ -12,6 +12,8 @@ import os
 def custom_404(e):
     return render_template("404.html"), 404
 
+
+
 def create_app(test_config = None):
     app = Flask(__name__)
 

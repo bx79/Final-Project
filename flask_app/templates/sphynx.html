@@ -3,6 +3,17 @@
 
     <h2>{{ question.question }}</h2>
 
+    {# show flashed messages if an authentication error occurs #}
+    {% with messages = get_flashed_messages() %}
+        {% if messages %}
+            {% for message in messages %}
+                <div class="error" role="alert">
+                    <span>{{ message }}</span>
+                </div>
+            {% endfor %}
+        {% endif %}
+    {% endwith %}
+
     <form method="POST">
         {{ form.csrf_token }}
         {{ form.answer.label }}

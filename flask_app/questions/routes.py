@@ -106,8 +106,8 @@ def sphynx(mode, custom):
                 User.objects(username = current_user.username).update_one(inc__quest_right=1)
 
             return redirect(url_for('questions.results', question=question["question"], answer=question["answer"].upper(), correct=True))
-        else:
-            flash('wrong answer, try again')
+        
+        flash('wrong answer, try again')
 
     skip = Skip()
     if skip.validate_on_submit():
@@ -152,3 +152,11 @@ def write_custom():
         return redirect(url_for('questions.home'))
 
     return render_template("write_question.html", form=customQuestion)
+
+@login_manager.unauthorized_handler
+def unauthorized():
+    if request.path.startswith("/api/"):
+        return jsonify({"error": "Authentication required"}), 401
+    
+    # Otherwise, redirect to login with the 'next' URL preserved
+    return redirect(url_for("login", next=request.url))
